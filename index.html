@@ -634,6 +634,24 @@
       outline-offset: 4px;
     }
 
+    .w3-badge-top-wrap {
+      position: relative;
+      display: inline-block;
+      line-height: 0;
+    }
+
+    .w3-badge-top-wrap .w3-badge-tip-below {
+      bottom: auto;
+      top: calc(100% + 10px);
+      transform: translateX(-50%) translateY(-4px);
+    }
+
+    .w3-badge-top-wrap:hover .w3-badge-tip,
+    .w3-badge-top-wrap:focus-within .w3-badge-tip {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
     @media (max-width: 767px) {
       .w3-badge-top {
         margin-right: 12px;
@@ -657,9 +675,11 @@
     </div>
 
     <div class="n-block right">
-      <a class="w3-badge-top" href="https://www.w3award.com/winners/gallery/?event=1101&amp;award=99&amp;search=Negotiated%20Intelligence" target="_blank" rel="noopener" title="w3 Awards 2026 Silver Winner: Negotiated Intelligence, General Websites - Arts &amp; Culture" aria-label="w3 Awards 2026 Silver Winner: Negotiated Intelligence, General Websites, Arts and Culture. View the official w3 winners gallery entry.">
+      <span class="w3-badge-top-wrap"><a class="w3-badge-top" href="https://www.w3award.com/winners/gallery/?event=1101&amp;award=99&amp;search=Negotiated%20Intelligence&amp;id=399532" target="_blank" rel="noopener" title="w3 Awards 2026 Silver Winner: Negotiated Intelligence, General Websites - Arts &amp; Culture" aria-label="w3 Awards 2026 Silver Winner: Negotiated Intelligence, General Websites, Arts and Culture. View the official w3 winners gallery entry.">
         <img src="assets/img/w3-silver-2026.png" alt="w3 Awards 2026 Silver Winner badge" width="52" height="52" />
       </a>
+        <span class="w3-badge-tip w3-badge-tip-below" role="tooltip">W3 Awards Silver Winner</span>
+      </span>
       <a href="https://thewrong.org/" target="_blank" data-node-type="commerce-cart-open-link" rel="noopener" aria-label="button" class="w-commerce-commercecartopenlink cart-button w-inline-block">
         <div class="h-h4 bold nav w-inline-block">
           <img style="opacity:0.5" src="assets/LOGO.png" loading="lazy" class="n-brand">
@@ -1159,17 +1179,21 @@
             .w3-badge-tip { position: absolute; bottom: calc(100% + 14px); left: 50%; transform: translateX(-50%) translateY(4px); width: max-content; max-width: 78vw; background: #111; border: 1px solid rgba(255,255,255,0.28); color: #f2f2f2; padding: 10px 14px; text-align: center; font-size: 13px; line-height: 1.55; letter-spacing: 0.02em; opacity: 0; pointer-events: none; transition: opacity 0.18s ease, transform 0.18s ease; z-index: 20; }
             .w3-badge-tip strong { display: block; font-size: 14px; letter-spacing: 0.04em; }
             .w3-badge-wrap:hover .w3-badge-tip, .w3-badge-wrap:focus-within .w3-badge-tip { opacity: 1; transform: translateX(-50%) translateY(0); }
+            .w3-badge-wrap { flex-direction: column; align-items: center; gap: 14px; }
+            .w3-badge-note { background: #111; border: 1px solid rgba(255,255,255,0.28); color: #f2f2f2; padding: 10px 14px; text-align: center; font-size: 13px; line-height: 1.55; letter-spacing: 0.02em; }
+            .w3-badge-note strong { display: block; font-size: 14px; letter-spacing: 0.04em; }
           </style>
           <div class="w3-badge-wrap">
-            <a class="w3-badge-link" href="https://www.w3award.com/winners/gallery/?event=1101&amp;award=99&amp;search=Negotiated%20Intelligence" target="_blank" rel="noopener" title="w3 Awards 2026 Silver Winner: Negotiated Intelligence, General Websites - Arts &amp; Culture" aria-label="w3 Awards 2026 Silver Winner: Negotiated Intelligence, General Websites, Arts and Culture. View the official w3 winners gallery entry.">
-              <img src="assets/img/w3-silver-2026.png" alt="w3 Awards 2026 Silver Winner badge" loading="lazy" width="132" height="132" />
-            </a>
-            <div class="w3-badge-tip" role="tooltip">
+                        <div class="w3-badge-note">
               <strong>2026 Silver Winner</strong>
               Negotiated Intelligence<br />
-              General Websites - Arts &amp; Culture<br />
+              General Websites – Arts &amp; Culture<br />
               21st Annual w3 Awards
             </div>
+            <a class="w3-badge-link" href="https://www.w3award.com/winners/gallery/?event=1101&amp;award=99&amp;search=Negotiated%20Intelligence&amp;id=399532" target="_blank" rel="noopener" title="w3 Awards 2026 Silver Winner: Negotiated Intelligence, General Websites - Arts &amp; Culture" aria-label="w3 Awards 2026 Silver Winner: Negotiated Intelligence, General Websites, Arts and Culture. View the official w3 winners gallery entry.">
+              <img src="assets/img/w3-silver-2026.png" alt="w3 Awards 2026 Silver Winner badge" loading="lazy" width="132" height="132" />
+            </a>
+
           </div>
           <div class=" f-row foot">
           <div class="h-h4 colophon" xstyle="max-width:50%">
