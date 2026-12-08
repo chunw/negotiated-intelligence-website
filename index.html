@@ -640,16 +640,76 @@
       line-height: 0;
     }
 
-    .w3-badge-top-wrap .w3-badge-tip-below {
-      bottom: auto;
-      top: calc(100% + 10px);
-      transform: translateX(-50%) translateY(-4px);
+    .w3-award-card {
+      position: absolute;
+      top: calc(100% + 12px);
+      left: 50%;
+      transform: translateX(-50%) translateY(6px);
+      width: max-content;
+      max-width: 80vw;
+      padding: 16px 18px 14px;
+      text-align: left;
+      line-height: 1.45;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      background: linear-gradient(rgba(12, 12, 14, 0.86), rgba(12, 12, 14, 0.86)) padding-box,
+        linear-gradient(135deg, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.08) 42%, rgba(255, 255, 255, 0.3)) border-box;
+      -webkit-backdrop-filter: blur(10px) saturate(1.25);
+      backdrop-filter: blur(10px) saturate(1.25);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55), 0 4px 12px rgba(0, 0, 0, 0.4);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+      z-index: 30;
     }
 
-    .w3-badge-top-wrap:hover .w3-badge-tip,
-    .w3-badge-top-wrap:focus-within .w3-badge-tip {
+    .w3-award-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 18px;
+      right: 18px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.75), transparent);
+    }
+
+    .w3-badge-top-wrap:hover .w3-award-card,
+    .w3-badge-top-wrap:focus-within .w3-award-card {
       opacity: 1;
       transform: translateX(-50%) translateY(0);
+    }
+
+    .w3-award-eyebrow {
+      display: block;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.34em;
+      text-transform: uppercase;
+      color: rgba(235, 235, 240, 0.62);
+      margin-bottom: 8px;
+    }
+
+    .w3-award-title {
+      display: block;
+      font-size: 19px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      line-height: 1.2;
+      color: #f5f5f7;
+    }
+
+    .w3-award-name {
+      display: block;
+      font-size: 13.5px;
+      color: rgba(240, 240, 245, 0.85);
+      margin-top: 5px;
+    }
+
+    .w3-award-cat {
+      display: block;
+      font-size: 12px;
+      color: rgba(200, 200, 208, 0.52);
+      margin-top: 3px;
     }
 
     @media (max-width: 767px) {
@@ -678,7 +738,12 @@
       <span class="w3-badge-top-wrap"><a class="w3-badge-top" href="https://www.w3award.com/winners/gallery/?event=1101&amp;award=99&amp;search=Negotiated%20Intelligence&amp;id=399532" target="_blank" rel="noopener" title="w3 Awards 2026 Silver Winner: Negotiated Intelligence, General Websites - Arts &amp; Culture" aria-label="w3 Awards 2026 Silver Winner: Negotiated Intelligence, General Websites, Arts and Culture. View the official w3 winners gallery entry.">
         <img src="assets/img/w3-silver-2026.png" alt="w3 Awards 2026 Silver Winner badge" width="52" height="52" />
       </a>
-        <span class="w3-badge-tip w3-badge-tip-below" role="tooltip">W3 Awards Silver Winner</span>
+        <span class="w3-award-card" role="tooltip">
+          <span class="w3-award-eyebrow">21st Annual w3 Awards</span>
+          <span class="w3-award-title">2026 Silver Winner</span>
+          <span class="w3-award-name">Negotiated Intelligence</span>
+          <span class="w3-award-cat">General Websites – Arts &amp; Culture</span>
+        </span>
       </span>
       <a href="https://thewrong.org/" target="_blank" data-node-type="commerce-cart-open-link" rel="noopener" aria-label="button" class="w-commerce-commercecartopenlink cart-button w-inline-block">
         <div class="h-h4 bold nav w-inline-block">
